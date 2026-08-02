@@ -102,7 +102,8 @@ img {
 .luxe {
   letter-spacing: 0.38em;
   text-transform: uppercase;
-  font-size: 20px;
+  font-size: 1rem;
+  font-style: italic;
 }
 
 .muted {
@@ -208,7 +209,7 @@ img {
 
 .hero-title {
   margin-top: 1.5rem;
-  font-size: 5rem;
+  font-size: 2.8rem;
   line-height: 1.05;
 }
 
