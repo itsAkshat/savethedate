@@ -91,7 +91,7 @@ function paint() {
     ctx.fillRect(Math.random() * width, Math.random() * height, 1, 1);
   }
 
-  ctx.font = "300 15px Jost, sans-serif";
+  ctx.font = "300 21px Jost, sans-serif";
   ctx.fillStyle = "rgba(60,42,20,0.8)";
   ctx.textAlign = "center";
   if ("letterSpacing" in ctx) ctx.letterSpacing = "8px";
@@ -121,7 +121,7 @@ function checkProgress() {
     total++;
     if (data[i] === 0) clear++;
   }
-  if (total > 0 && clear / total >= 0.5) {
+  if (total > 0 && clear / total >= 0.2) {
     revealed = true;
     canvas.style.opacity = "0";
     canvas.style.pointerEvents = "none";
