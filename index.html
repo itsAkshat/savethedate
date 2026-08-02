@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Akshat &amp; Divya</title>
+    <meta
+      name="description"
+      content="A couture celebration in Paris. Scratch the gold to reveal the invitation, count down with us, and save the date."
+    />
+    <meta property="og:title" content="Akshat &amp; Divya" />
+    <meta
+      property="og:description"
+      content="A couture celebration in Paris. Scratch the gold to reveal the invitation and count down with us."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <img
+          id="hero-img"
+          class="hero-img"
+          src="./assets/hero.jpg"
+          alt="Bride and groom's hands resting on ivory silk"
+          width="1408"
+          height="1808"
+        />
+        <div class="veil" aria-hidden="true"></div>
+        <div class="hero-copy" id="hero-copy">
+          <p class="reveal luxe">Mark your calendars. We're making memories.</p>
+          <h1 class="reveal hero-title">
+            Akshat<span class="gold-text shimmer amp">&amp;</span>Divya
+          </h1>
+          <div class="gold-rule reveal rule-lg"></div>
+          <p class="reveal luxe date-line">Love is Calling · The Start Of Forever. &nbsp;·&nbsp;</p>
+        </div>
+      </section>
+
+      <!-- Scratch reveal -->
+      <section class="section">
+        <div class="fade" data-fade>
+          <div class="wrap-xl">
+            <p class="luxe muted center mb-8">Scratch Below To Reveal The Date</p>
+            <div class="scratch" id="scratch">
+              <div class="glass card-pad">
+                <div class="center">
+                  <p class="luxe muted"></p>
+                  <h2 class="card-title">
+                    Save the Date
+                  </h2>
+                  <div class="gold-rule rule-sm"></div>
+                  <p class="display-lg">14th-16th February, 2027 </p>
+                  <p class="muted sm mt-2"></p>
+                  <p class="venue">Jim Corbett</p>
+                  <p class="muted sm mt-1">Uttarakhand, India</p>
+                </div>
+              </div>
+              <canvas id="scratch-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Countdown (revealed after scratching) -->
+      <section class="section-sm hidden" id="countdown-section">
+        <div class="wrap-2xl center">
+          <h2 class="italic-title">Countdown</h2>
+          <div class="gold-rule rule-sm"></div>
+          <div class="countdown" id="countdown">
+            <div class="glass unit"><div class="num" data-unit="days">--</div><div class="unit-label">Days</div></div>
+            <div class="glass unit"><div class="num" data-unit="hours">--</div><div class="unit-label">Hours</div></div>
+            <div class="glass unit"><div class="num" data-unit="minutes">--</div><div class="unit-label">Minutes</div></div>
+            <div class="glass unit"><div class="num" data-unit="seconds">--</div><div class="unit-label">Seconds</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="section">
+        <div class="fade" data-fade>
+          <p class="luxe muted center">The Beginnings</p>
+          <h2 class="center gallery-title">A glimpse of the Roka</h2>
+        </div>
+        <div class="gallery">
+          <figure class="fade offset" data-fade style="--d: 0ms">
+            <img src="./assets/g1.jpg" alt="White orchid and peony bridal bouquet on marble" loading="lazy" width="900" height="1100" />
+          </figure>
+          <figure class="fade" data-fade style="--d: 90ms">
+            <img src="./assets/g2.jpg" alt="Candlelit reception table with gold cutlery" loading="lazy" width="900" height="1100" />
+          </figure>
+          <figure class="fade" data-fade style="--d: 180ms">
+            <img src="./assets/g3.jpg" alt="Bride in ivory couture gown in a marble hall" loading="lazy" width="900" height="1100" />
+          </figure>
+          <figure class="fade offset" data-fade style="--d: 270ms">
+            <img src="./assets/g4.jpg" alt="Gold foil invitation flatlay with wax seal" loading="lazy" width="900" height="1100" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Invitation to follow -->
+      <section class="section-bottom">
+        <div class="fade" data-fade>
+          <div class="glass follow-card center">
+            <p class="luxe muted">Save the date</p>
+            <h2 class="italic-title">Invitation to follow</h2>
+            <div class="gold-rule rule-sm"></div>
+            <p class="muted sm leading">
+              A formal invitation with full details will be shared in the months ahead.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p class="gold-text monogram">A &amp; D</p>
+        <p class="luxe muted footer-note"> ·  Bound by Love · </p>
+      </footer>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
